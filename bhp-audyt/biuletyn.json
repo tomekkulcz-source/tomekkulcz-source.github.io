@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-27T14:07:05Z",
+ "generatedAt": "2026-11-28T13:24:25Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 5,
    "new": 0,
-   "lastOk": "2026-11-27",
+   "lastOk": "2026-11-28",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-11-27",
+   "lastOk": "2026-11-28",
    "primed": true
   },
   {
@@ -33,9 +33,9 @@
    "home": "https://www.pip.gov.pl/",
    "cat": "pip",
    "ok": true,
-   "found": 0,
+   "found": 8,
    "new": 0,
-   "lastOk": "2026-11-27",
+   "lastOk": "2026-11-28",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 22,
    "new": 0,
-   "lastOk": "2026-11-27",
+   "lastOk": "2026-11-28",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "lastOk": "2026-11-27",
+   "lastOk": "2026-11-28",
    "primed": true
   },
   {
@@ -70,8 +70,8 @@
    "cat": "wiadomosci",
    "ok": true,
    "found": 16,
-   "new": 1,
-   "lastOk": "2026-11-27",
+   "new": 0,
+   "lastOk": "2026-11-28",
    "primed": true
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-11-27",
+   "lastOk": "2026-11-28",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-11-27",
+   "lastOk": "2026-11-28",
    "primed": true
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-11-27",
+   "lastOk": "2026-11-28",
    "primed": true
   },
   {
@@ -118,8 +118,8 @@
    "cat": "ppoz",
    "ok": true,
    "found": 4,
-   "new": 1,
-   "lastOk": "2026-11-27",
+   "new": 0,
+   "lastOk": "2026-11-28",
    "primed": true
   }
  ],
@@ -1798,6 +1798,7 @@
   "232aa6f5fa97",
   "25f3258d74f6",
   "26fdb53e6c63",
+  "2922e51af87f",
   "2996a3cf6d79",
   "3026c9ea4c60",
   "31ea1ea974d5",
@@ -1891,10 +1892,12 @@
   "cc220807dedb",
   "cc329e360f2d",
   "cc3e3c664e31",
+  "cc7336f7b870",
   "cd1b99d7a663",
   "ce3f57ad48ac",
   "ce63f8d24eeb",
   "cfe261790c1e",
+  "d09d96ef24e0",
   "d1499f320cc1",
   "d1dcee98cb2a",
   "d76d605fd376",
