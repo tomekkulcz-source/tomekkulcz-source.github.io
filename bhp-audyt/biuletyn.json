@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30T15:55:31Z",
+ "generatedAt": "2026-12-01T22:58:25Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 5,
    "new": 0,
-   "lastOk": "2026-11-30",
+   "lastOk": "2026-12-01",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-11-30",
+   "lastOk": "2026-12-01",
    "primed": true
   },
   {
@@ -33,9 +33,9 @@
    "home": "https://www.pip.gov.pl/",
    "cat": "pip",
    "ok": true,
-   "found": 0,
-   "new": 0,
-   "lastOk": "2026-11-30",
+   "found": 8,
+   "new": 1,
+   "lastOk": "2026-12-01",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 22,
    "new": 0,
-   "lastOk": "2026-11-30",
+   "lastOk": "2026-12-01",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "lastOk": "2026-11-30",
+   "lastOk": "2026-12-01",
    "primed": true
   },
   {
@@ -69,9 +69,9 @@
    "home": "https://www.udt.gov.pl/",
    "cat": "wiadomosci",
    "ok": true,
-   "found": 16,
-   "new": 0,
-   "lastOk": "2026-11-30",
+   "found": 18,
+   "new": 2,
+   "lastOk": "2026-12-01",
    "primed": true
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-11-30",
+   "lastOk": "2026-12-01",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-11-30",
+   "lastOk": "2026-12-01",
    "primed": true
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-11-30",
+   "lastOk": "2026-12-01",
    "primed": true
   },
   {
@@ -119,11 +119,32 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "lastOk": "2026-11-30",
+   "lastOk": "2026-12-01",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "aed5d3edc9f6",
+   "src": "udt",
+   "cat": "wiadomosci",
+   "title": "„INSPEKTOR” UDT WYDANIE 3-4/2026",
+   "lead": "Urząd Dozoru Technicznego (UDT) jest państwową osobą prawną działającą w obszarze bezpieczeństwa urządzeń technicznych. WSPIERAMY ROZWÓJ. DBAMY O BEZPIECZEŃSTWO.",
+   "url": "https://www.udt.gov.pl/aktualnosci/inspektor-udt-wydanie-3-4-2026",
+   "date": "2026-12-01",
+   "seen": "2026-12-01",
+   "dateGuess": true
+  },
+  {
+   "id": "d0ffcb3b5eb1",
+   "src": "pip",
+   "cat": "pip",
+   "title": "Praca w niedziele handlowe w grudniu",
+   "lead": "To, że w grudniu we wszystkie niedziele przed Bożym Narodzeniem sklepy będą mogły być otwarte, nie oznacza, że pracownik musi spędzić trzy niedziele w pracy. Przepisy przewidują bowiem w tym zakresie ograniczenia chroniące osoby zatrudnione w handlu – przypomina Główny Inspektor Pracy Janusz Krasoń.",
+   "url": "https://www.pip.gov.pl/aktualnosci/praca-w-niedziele-handlowe-w-grudniu",
+   "date": "2026-11-30",
+   "seen": "2026-12-01"
+  },
   {
    "id": "2d9b08e2ced6",
    "src": "udt",
@@ -1805,6 +1826,7 @@
   "31ea1ea974d5",
   "31eb6736be41",
   "32dbdc2ed2e6",
+  "32effc9807a8",
   "33e6cef2e1f0",
   "33ecc8bacfe1",
   "3649bd39f41a",
@@ -1834,6 +1856,7 @@
   "6569acf57b06",
   "66a882d6c04c",
   "67293020455e",
+  "6825da03a460",
   "6a7d0553ff4d",
   "6dc98afa0398",
   "6eeac15a0cc8",
@@ -1861,6 +1884,7 @@
   "8fe30a9f525b",
   "92b86930b4fa",
   "932215b17613",
+  "96016d673d92",
   "97575685999e",
   "97e64a4e73d2",
   "98180715eebc",
@@ -1875,6 +1899,7 @@
   "b1183e20ca33",
   "b29de201aae1",
   "b5e013180f1c",
+  "b5e47b0ddd9f",
   "b6b369a1d899",
   "b7baf18fd6db",
   "be6be99f80f0",
