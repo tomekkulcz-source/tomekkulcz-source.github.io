@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T22:58:25Z",
+ "generatedAt": "2026-12-03T04:06:05Z",
  "sources": [
   {
    "id": "du",
@@ -9,9 +9,9 @@
    "home": "https://dziennikustaw.gov.pl/",
    "cat": "przepisy",
    "ok": true,
-   "found": 5,
+   "found": 4,
    "new": 0,
-   "lastOk": "2026-12-01",
+   "lastOk": "2026-12-03",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-01",
+   "lastOk": "2026-12-03",
    "primed": true
   },
   {
@@ -33,9 +33,9 @@
    "home": "https://www.pip.gov.pl/",
    "cat": "pip",
    "ok": true,
-   "found": 8,
-   "new": 1,
-   "lastOk": "2026-12-01",
+   "found": 0,
+   "new": 0,
+   "lastOk": "2026-12-03",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 22,
    "new": 0,
-   "lastOk": "2026-12-01",
+   "lastOk": "2026-12-03",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "lastOk": "2026-12-01",
+   "lastOk": "2026-12-03",
    "primed": true
   },
   {
@@ -70,8 +70,8 @@
    "cat": "wiadomosci",
    "ok": true,
    "found": 18,
-   "new": 2,
-   "lastOk": "2026-12-01",
+   "new": 1,
+   "lastOk": "2026-12-03",
    "primed": true
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-01",
+   "lastOk": "2026-12-03",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-01",
+   "lastOk": "2026-12-03",
    "primed": true
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-01",
+   "lastOk": "2026-12-03",
    "primed": true
   },
   {
@@ -117,13 +117,23 @@
    "home": "https://www.gov.pl/web/kgpsp",
    "cat": "ppoz",
    "ok": true,
-   "found": 4,
-   "new": 0,
-   "lastOk": "2026-12-01",
+   "found": 5,
+   "new": 1,
+   "lastOk": "2026-12-03",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "ff5d3d883dc2",
+   "src": "psp",
+   "cat": "ppoz",
+   "title": "Przegląd Pożarniczy - 11/2026",
+   "lead": "",
+   "url": "https://www.gov.pl/web/kgpsp/przeglad-pozarniczy---112026",
+   "date": "2026-12-02",
+   "seen": "2026-12-03"
+  },
   {
    "id": "aed5d3edc9f6",
    "src": "udt",
@@ -1847,6 +1857,7 @@
   "4bd417eaefb1",
   "4d26f7cbd0b0",
   "5012898e90d0",
+  "56a5e5c16a08",
   "57ee87291177",
   "5886aa860e56",
   "58e5a9a4265f",
@@ -1857,6 +1868,7 @@
   "66a882d6c04c",
   "67293020455e",
   "6825da03a460",
+  "68b2cd9fe10c",
   "6a7d0553ff4d",
   "6dc98afa0398",
   "6eeac15a0cc8",
@@ -1946,6 +1958,7 @@
   "ee47b1e05f32",
   "efe5f6d8577a",
   "effbff2c3049",
+  "f3a620fd6cfd",
   "f4c8c5cfb723",
   "f6f25f62855b",
   "fa1badb1d4e7",
