@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T04:06:05Z",
+ "generatedAt": "2026-12-04T05:27:42Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "primed": true
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 22,
    "new": 0,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "primed": true
   },
   {
@@ -82,8 +82,8 @@
    "cat": "wiadomosci",
    "ok": true,
    "found": 2,
-   "new": 0,
-   "lastOk": "2026-12-03",
+   "new": 1,
+   "lastOk": "2026-12-04",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "primed": true
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "primed": true
   },
   {
@@ -118,12 +118,22 @@
    "cat": "ppoz",
    "ok": true,
    "found": 5,
-   "new": 1,
-   "lastOk": "2026-12-03",
+   "new": 0,
+   "lastOk": "2026-12-04",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "dfcb0a079087",
+   "src": "mrpips",
+   "cat": "wiadomosci",
+   "title": "Już prawie 3 tysiące osób z umowami o pracę zamiast śmieciówek",
+   "lead": "W czwartek 3 grudnia 2026 r. w Sejmie odbyła się konferencja prasowa ministry rodziny, pracy i polityki społecznej Agnieszki Dziemianowicz-Bąk z udziałem Głównego Inspektora Pracy Janusza Krasonia. Tematem były efekty reformy Państwowej Inspekcji Pracy oraz planowane przez Inspekcję kontrole warunków pracy w handlu.",
+   "url": "https://www.gov.pl/web/rodzina/juz-prawie-3-tysiace-osob-z-umowami-o-prace-zamiast-smieciowek",
+   "date": "2026-12-03",
+   "seen": "2026-12-04"
+  },
   {
    "id": "ff5d3d883dc2",
    "src": "psp",
@@ -1914,6 +1924,7 @@
   "b5e47b0ddd9f",
   "b6b369a1d899",
   "b7baf18fd6db",
+  "bccc6b7421af",
   "be6be99f80f0",
   "becf71f6de8e",
   "bf3837359c29",
@@ -1958,6 +1969,7 @@
   "ee47b1e05f32",
   "efe5f6d8577a",
   "effbff2c3049",
+  "f0268955317f",
   "f3a620fd6cfd",
   "f4c8c5cfb723",
   "f6f25f62855b",
