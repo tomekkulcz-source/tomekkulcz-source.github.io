@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-04T05:27:42Z",
+ "generatedAt": "2026-12-05T13:36:07Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "primed": true
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 22,
    "new": 0,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "primed": true
   },
   {
@@ -82,8 +82,8 @@
    "cat": "wiadomosci",
    "ok": true,
    "found": 2,
-   "new": 1,
-   "lastOk": "2026-12-04",
+   "new": 0,
+   "lastOk": "2026-12-05",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "primed": true
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "primed": true
   },
   {
@@ -117,9 +117,9 @@
    "home": "https://www.gov.pl/web/kgpsp",
    "cat": "ppoz",
    "ok": true,
-   "found": 5,
+   "found": 4,
    "new": 0,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "primed": true
   }
  ],
@@ -1834,6 +1834,7 @@
   "1cfc2693a0c9",
   "1e0d55e16136",
   "1e5cdf9f2485",
+  "1eff42b56012",
   "202461636601",
   "215f1f6f8212",
   "232aa6f5fa97",
@@ -1843,6 +1844,7 @@
   "2922e51af87f",
   "2996a3cf6d79",
   "3026c9ea4c60",
+  "30dded271949",
   "31ea1ea974d5",
   "31eb6736be41",
   "32dbdc2ed2e6",
@@ -1880,6 +1882,7 @@
   "6825da03a460",
   "68b2cd9fe10c",
   "6a7d0553ff4d",
+  "6b8ca661fc91",
   "6dc98afa0398",
   "6eeac15a0cc8",
   "7205eb42b84a",
@@ -1895,6 +1898,7 @@
   "7793c97f6d68",
   "79858158de0a",
   "7db47b2adb91",
+  "7df6552bd79f",
   "7f2241db5f13",
   "7f46b2eb75cc",
   "7f4740b588e8",
@@ -1938,6 +1942,7 @@
   "c6aeccaa1eb2",
   "c71f2ca92bd3",
   "c95c9d5912c2",
+  "c9865fbe94f4",
   "ca0d9b2fcab0",
   "cb653817ab83",
   "cc220807dedb",
