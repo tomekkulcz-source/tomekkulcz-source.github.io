@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T13:36:07Z",
+ "generatedAt": "2026-12-06T13:49:34Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "lastOk": "2026-12-05",
+   "lastOk": "2026-12-06",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-05",
+   "lastOk": "2026-12-06",
    "primed": true
   },
   {
@@ -33,9 +33,9 @@
    "home": "https://www.pip.gov.pl/",
    "cat": "pip",
    "ok": true,
-   "found": 0,
-   "new": 0,
-   "lastOk": "2026-12-05",
+   "found": 8,
+   "new": 5,
+   "lastOk": "2026-12-06",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 22,
    "new": 0,
-   "lastOk": "2026-12-05",
+   "lastOk": "2026-12-06",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "lastOk": "2026-12-05",
+   "lastOk": "2026-12-06",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-05",
+   "lastOk": "2026-12-06",
    "primed": true
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-05",
+   "lastOk": "2026-12-06",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-05",
+   "lastOk": "2026-12-06",
    "primed": true
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-05",
+   "lastOk": "2026-12-06",
    "primed": true
   },
   {
@@ -119,11 +119,41 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "lastOk": "2026-12-05",
+   "lastOk": "2026-12-06",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "e6e691f7c8b8",
+   "src": "pip",
+   "cat": "pip",
+   "title": "Rusza infolinia Państwowej Inspekcji Pracy",
+   "lead": "Zima niesie poważne wyzwania związane z zapewnieniem właściwych warunków pracy. Od poniedziałku 7 grudnia Państwowa Inspekcja Pracy uruchamia infolinię, za pośrednictwem której będzie można zgłosić zbyt niską temperaturę w miejscu pracy.",
+   "url": "https://www.pip.gov.pl/aktualnosci/rusza-infolinia-panstwowej-inspekcji-pracy",
+   "date": "2026-12-04",
+   "seen": "2026-12-06"
+  },
+  {
+   "id": "5e9d48ccc3ef",
+   "src": "pip",
+   "cat": "pip",
+   "title": "Bezpieczne dzieciństwo na wsi przez cały rok",
+   "lead": "Kiedy mówimy o bezpieczeństwie pracy, najczęściej myślimy o fabrykach, placach budów, pracownikach na etacie i obowiązkach pracodawców. Jednak na obszarach wiejskich granica między miejscem pracy a domem bywa niemal niewidoczna. Ciągle wiele gospodarstw rolnych jest jednocześnie zakładem produkcyjnym, miejscem…",
+   "url": "https://www.pip.gov.pl/aktualnosci/bezpieczne-dziecinstwo-na-wsi-przez-caly-rok",
+   "date": "2026-12-04",
+   "seen": "2026-12-06"
+  },
+  {
+   "id": "422b12d77ee3",
+   "src": "pip",
+   "cat": "pip",
+   "title": "Sukces Inspekcji Pracy to sukces tysięcy rodzin",
+   "lead": "– Umowy cywilnoprawne były, są i będą obecne na polskim rynku pracy, bo prawo dopuszcza taką formę zatrudnienia, ale bez wątpienia mamy też do czynienia z tym, że umowy cywilnoprawne bywają nadużywane w sytuacji, gdy właściwe jest zatrudnienie pracownicze – powiedział Główny Inspektor Pracy Janusz Krasoń.",
+   "url": "https://www.pip.gov.pl/aktualnosci/sukces-inspekcji-pracy-to-sukces-tysiecy-rodzin",
+   "date": "2026-12-03",
+   "seen": "2026-12-06"
+  },
   {
    "id": "dfcb0a079087",
    "src": "mrpips",
@@ -133,6 +163,26 @@
    "url": "https://www.gov.pl/web/rodzina/juz-prawie-3-tysiace-osob-z-umowami-o-prace-zamiast-smieciowek",
    "date": "2026-12-03",
    "seen": "2026-12-04"
+  },
+  {
+   "id": "b34b2aafe6f0",
+   "src": "pip",
+   "cat": "pip",
+   "title": "UWAGA! Państwowa Inspekcja Pracy informuje",
+   "lead": "Informujemy, że w związku ze szkoleniem pracowników, porady prawne z zakresu legalności zatrudnienia obywateli Ukrainy na terytorium Rzeczypospolitej Polskiej w języku ukraińskim nie będą udzielane w dniach 02.12.2026 - 03.12.2026. Інформуємо, що в зв'язку з навчанням працівників, консультації щодо законності…",
+   "url": "https://www.pip.gov.pl/aktualnosci/uwaga-panstwowa-inspekcja-pracy-informuje-2",
+   "date": "2026-12-02",
+   "seen": "2026-12-06"
+  },
+  {
+   "id": "d09644be10ad",
+   "src": "pip",
+   "cat": "pip",
+   "title": "Umowa cywilnoprawna czy stosunek pracy?",
+   "lead": "Zatrudnienie na podstawie umowy zlecenia, umowy o świadczenie usług czy kontraktu B2B jest dopuszczalną formą współpracy. Wybór rodzaju umowy nie jest jednak dowolny – powinien odpowiadać warunkom, w jakich praca będzie faktycznie wykonywana. Nie można zastępować umowy o pracę umową cywilnoprawną, jeżeli praca jest…",
+   "url": "https://www.pip.gov.pl/aktualnosci/praktyczny-poradnik-dla-zatrudniajacych-i-zatrudnianych",
+   "date": "2026-12-02",
+   "seen": "2026-12-06"
   },
   {
    "id": "ff5d3d883dc2",
