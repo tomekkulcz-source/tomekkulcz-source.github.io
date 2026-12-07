@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T13:49:34Z",
+ "generatedAt": "2026-12-07T15:55:32Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "primed": true
   },
   {
@@ -34,8 +34,8 @@
    "cat": "pip",
    "ok": true,
    "found": 8,
-   "new": 5,
-   "lastOk": "2026-12-06",
+   "new": 0,
+   "lastOk": "2026-12-07",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 22,
    "new": 0,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "primed": true
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "primed": true
   },
   {
@@ -106,8 +106,8 @@
    "cat": "ue",
    "ok": true,
    "found": 10,
-   "new": 0,
-   "lastOk": "2026-12-06",
+   "new": 1,
+   "lastOk": "2026-12-07",
    "primed": true
   },
   {
@@ -119,11 +119,21 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "fac568f4c9e8",
+   "src": "osha",
+   "cat": "ue",
+   "title": "From safety rules to safer workplaces: discover EU-OSHA’s new LinkedIn digest",
+   "lead": "What helps businesses turn occupational safety and health (OSH) requirements into effective workplace prevention? EU-OSHA has launched its Safety and Health at Work Digest, a new LinkedIn series exploring key workplace safety and health challenges and practical ways to address them.",
+   "url": "https://osha.europa.eu/en/oshnews/safety-rules-safer-workplaces-discover-eu-oshas-new-linkedin-digest",
+   "date": "2026-12-07",
+   "seen": "2026-12-07"
+  },
   {
    "id": "e6e691f7c8b8",
    "src": "pip",
@@ -1926,11 +1936,13 @@
   "5d1b6d20d792",
   "5f975481e2d6",
   "6069ca90bed6",
+  "61dd2c2abc39",
   "6569acf57b06",
   "66a882d6c04c",
   "67293020455e",
   "6825da03a460",
   "68b2cd9fe10c",
+  "69eb25f64af0",
   "6a7d0553ff4d",
   "6b8ca661fc91",
   "6dc98afa0398",
