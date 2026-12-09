@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T15:47:40Z",
+ "generatedAt": "2026-12-09T18:11:22Z",
  "sources": [
   {
    "id": "du",
@@ -8,9 +8,10 @@
    "full": "Dziennik Ustaw RP (API Sejmu — ELI)",
    "home": "https://dziennikustaw.gov.pl/",
    "cat": "przepisy",
-   "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "lastOk": "2026-12-07",
+   "ok": true,
+   "found": 4,
+   "new": 0,
+   "lastOk": "2026-12-09",
    "primed": true
   },
   {
@@ -22,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-08",
+   "lastOk": "2026-12-09",
    "primed": true
   },
   {
@@ -34,7 +35,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-08",
+   "lastOk": "2026-12-09",
    "primed": true
   },
   {
@@ -46,7 +47,7 @@
    "ok": true,
    "found": 22,
    "new": 0,
-   "lastOk": "2026-12-08",
+   "lastOk": "2026-12-09",
    "primed": true
   },
   {
@@ -58,7 +59,7 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "lastOk": "2026-12-08",
+   "lastOk": "2026-12-09",
    "primed": true
   },
   {
@@ -70,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-08",
+   "lastOk": "2026-12-09",
    "primed": true
   },
   {
@@ -81,8 +82,8 @@
    "cat": "wiadomosci",
    "ok": true,
    "found": 2,
-   "new": 0,
-   "lastOk": "2026-12-08",
+   "new": 1,
+   "lastOk": "2026-12-09",
    "primed": true
   },
   {
@@ -94,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-08",
+   "lastOk": "2026-12-09",
    "primed": true
   },
   {
@@ -105,8 +106,8 @@
    "cat": "ue",
    "ok": true,
    "found": 10,
-   "new": 0,
-   "lastOk": "2026-12-08",
+   "new": 1,
+   "lastOk": "2026-12-09",
    "primed": true
   },
   {
@@ -116,13 +117,33 @@
    "home": "https://www.gov.pl/web/kgpsp",
    "cat": "ppoz",
    "ok": true,
-   "found": 4,
+   "found": 2,
    "new": 0,
-   "lastOk": "2026-12-08",
+   "lastOk": "2026-12-09",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "de30975619cb",
+   "src": "mrpips",
+   "cat": "wiadomosci",
+   "title": "Skrócony czas pracy działa również w Działdowie",
+   "lead": "„Firma KAJ, która bierze udział w pilotażu, jest doskonałym przykładem, że w branży przemysłowej, w branży produkcyjnej podmiot prywatny może budować swoją siłę i przyszłość na innowacjach, na kreatywnym podejściu do zarządzania czasem pracy – na szacunku dla dobrostanu pracowników i na równowadze między życiem…",
+   "url": "https://www.gov.pl/web/rodzina/skrocony-czas-pracy-dziala-rowniez-w-dzialdowie",
+   "date": "2026-12-09",
+   "seen": "2026-12-09"
+  },
+  {
+   "id": "230ea72dac72",
+   "src": "osha",
+   "cat": "ue",
+   "title": "Call for abstracts: EU-OSHA session at the 2027 European Survey Research Association Conference",
+   "lead": "How can survey research keep pace with the changing world of work and its impact on workers’ health?",
+   "url": "https://osha.europa.eu/en/oshnews/call-abstracts-eu-osha-session-2027-european-survey-research-association-conference",
+   "date": "2026-12-09",
+   "seen": "2026-12-09"
+  },
   {
    "id": "fac568f4c9e8",
    "src": "osha",
@@ -1970,6 +1991,7 @@
   "861514b12028",
   "8b3b0779794f",
   "8fe30a9f525b",
+  "9009e6014aa0",
   "92b86930b4fa",
   "932215b17613",
   "96016d673d92",
