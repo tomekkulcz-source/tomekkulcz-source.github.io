@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T18:11:22Z",
+ "generatedAt": "2026-12-10T19:59:47Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 4,
    "new": 0,
-   "lastOk": "2026-12-09",
+   "lastOk": "2026-12-10",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-09",
+   "lastOk": "2026-12-10",
    "primed": true
   },
   {
@@ -33,9 +33,9 @@
    "home": "https://www.pip.gov.pl/",
    "cat": "pip",
    "ok": true,
-   "found": 0,
-   "new": 0,
-   "lastOk": "2026-12-09",
+   "found": 8,
+   "new": 2,
+   "lastOk": "2026-12-10",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 22,
    "new": 0,
-   "lastOk": "2026-12-09",
+   "lastOk": "2026-12-10",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 20,
    "new": 0,
-   "lastOk": "2026-12-09",
+   "lastOk": "2026-12-10",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-09",
+   "lastOk": "2026-12-10",
    "primed": true
   },
   {
@@ -82,8 +82,8 @@
    "cat": "wiadomosci",
    "ok": true,
    "found": 2,
-   "new": 1,
-   "lastOk": "2026-12-09",
+   "new": 0,
+   "lastOk": "2026-12-10",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-09",
+   "lastOk": "2026-12-10",
    "primed": true
   },
   {
@@ -106,8 +106,8 @@
    "cat": "ue",
    "ok": true,
    "found": 10,
-   "new": 1,
-   "lastOk": "2026-12-09",
+   "new": 0,
+   "lastOk": "2026-12-10",
    "primed": true
   },
   {
@@ -119,11 +119,31 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-09",
+   "lastOk": "2026-12-10",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "2bed45068f90",
+   "src": "pip",
+   "cat": "pip",
+   "title": "Nagrody Głównego Inspektora Pracy dla dziennikarzy i influencerów",
+   "lead": "– To między innymi dzięki państwa pracy Państwowa Inspekcja Pracy może ten kończący się rok zaliczyć do udanych. A był to rok, w którym zmierzyliśmy się z wdrożeniem największej od lat reformy uprawnień inspektorek i inspektorów pracy – powiedział zastępca Głównego Inspektora Pracy Jarosław Leśniewski podczas…",
+   "url": "https://www.pip.gov.pl/aktualnosci/nagrody-glownego-inspektora-pracy-dla-dziennikarzy-i-influencerow",
+   "date": "2026-12-10",
+   "seen": "2026-12-10"
+  },
+  {
+   "id": "c64a717fe24c",
+   "src": "pip",
+   "cat": "pip",
+   "title": "Finał XXIV edycji konkursu „Bezpiecznie od startu”",
+   "lead": "– Zaczynacie swoją drogę zawodową i bardzo ważne, by była ona bezpieczna. Rzemiosło to szlachetna sztuka, którą uprawiali nawet królowie. Zygmunt III Waza nie robił tego jednak bezpiecznie, bo wiemy z przekazów, że gdy w wolnym czasie zajmował się złotnictwem, a dokładnie odlewaniem kielichów i monstrancji, spowodował…",
+   "url": "https://www.pip.gov.pl/aktualnosci/final-xxiv-edycji-konkursu-bezpiecznie-od-startu",
+   "date": "2026-12-09",
+   "seen": "2026-12-10"
+  },
   {
    "id": "de30975619cb",
    "src": "mrpips",
@@ -1990,6 +2010,7 @@
   "85ae6d5b4c8c",
   "861514b12028",
   "8b3b0779794f",
+  "8b509084dcb3",
   "8fe30a9f525b",
   "9009e6014aa0",
   "92b86930b4fa",
@@ -2066,6 +2087,7 @@
   "fa1badb1d4e7",
   "fb794d8c07a1",
   "fc98f1d26d6d",
-  "fcd90a6f2cfb"
+  "fcd90a6f2cfb",
+  "ff9e7f411aaf"
  ]
 }
