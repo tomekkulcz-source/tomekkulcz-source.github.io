@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T19:56:57Z",
+ "generatedAt": "2026-12-14T21:21:48Z",
  "sources": [
   {
    "id": "du",
@@ -9,9 +9,9 @@
    "home": "https://dziennikustaw.gov.pl/",
    "cat": "przepisy",
    "ok": true,
-   "found": 4,
-   "new": 0,
-   "lastOk": "2026-12-12",
+   "found": 5,
+   "new": 1,
+   "lastOk": "2026-12-14",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-12",
+   "lastOk": "2026-12-14",
    "primed": true
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-12",
+   "lastOk": "2026-12-14",
    "primed": true
   },
   {
@@ -45,9 +45,9 @@
    "home": "https://www.ciop.pl/newsletter-bhp",
    "cat": "wiedza",
    "ok": true,
-   "found": 22,
-   "new": 0,
-   "lastOk": "2026-12-12",
+   "found": 21,
+   "new": 5,
+   "lastOk": "2026-12-14",
    "primed": true
   },
   {
@@ -57,9 +57,9 @@
    "home": "https://www.ciop.pl/newsletter-bhp",
    "cat": "chemia",
    "ok": true,
-   "found": 20,
-   "new": 0,
-   "lastOk": "2026-12-12",
+   "found": 17,
+   "new": 5,
+   "lastOk": "2026-12-14",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-12",
+   "lastOk": "2026-12-14",
    "primed": true
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-12",
+   "lastOk": "2026-12-14",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-12",
+   "lastOk": "2026-12-14",
    "primed": true
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-12",
+   "lastOk": "2026-12-14",
    "primed": true
   },
   {
@@ -119,11 +119,25 @@
    "ok": true,
    "found": 1,
    "new": 0,
-   "lastOk": "2026-12-12",
+   "lastOk": "2026-12-14",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "82a1b5dead7b",
+   "src": "du",
+   "cat": "przepisy",
+   "title": "Rozporządzenie Ministra Infrastruktury z dnia 29 października 2026 r. w sprawie ramowych programów szkoleń i wymagań egzaminacyjnych dla marynarzy działu maszynowego",
+   "lead": "",
+   "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001664",
+   "date": "2026-12-11",
+   "seen": "2026-12-14",
+   "addr": "Dz.U. 2026 poz. 1664",
+   "type": "Rozporządzenie",
+   "kind": "new",
+   "inForce": "2026-12-26"
+  },
   {
    "id": "2bed45068f90",
    "src": "pip",
@@ -243,6 +257,126 @@
    "url": "https://www.gov.pl/web/kgpsp/przeglad-pozarniczy---112026",
    "date": "2026-12-02",
    "seen": "2026-12-03"
+  },
+  {
+   "id": "920f4fef5d9d",
+   "src": "ciop",
+   "cat": "wiedza",
+   "title": "Nawodnienie ma znaczenie – pięć bezpłatnych webinarów",
+   "lead": "Jak nieprawidłowe nawodnienie wpływa na serce, nerki i skórę? Jak udzielić pierwszej pomocy osobie, która uległa przegrzaniu lub jest odwodniona? To niektóre z tematów pięciu bezpłatnych webinarów organizowanych w ramach kampanii edukacyjnej CIOP-PIB „Nawodnienie ma znaczenie”. Spotkania odbywają się do 12 grudnia…",
+   "url": "https://nawodnieniemaznaczenie.pl/",
+   "issue": "Newsletter CIOP-PIB BHP 12/2026",
+   "issueUrl": "https://www.ciop.pl/CIOPPortalWAR/static/pz_ciop/newsletter/bhp/2026/12/newsletter-bhp202612s.html",
+   "date": "2026-12-01",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "5c88906269e3",
+   "src": "ciop",
+   "cat": "wiedza",
+   "title": "Menopauza i andropauza w pracy – dwa bezpłatne webinary",
+   "lead": "Problemy z koncentracją, zaburzenia snu czy wahania nastroju to niektóre z objawów towarzyszących zmianom hormonalnym, które mogą utrudniać osobom w okresie menopauzy i andropauzy codzienne funkcjonowanie, również w pracy. Jak sobie z nimi radzić i jak pracodawcy mogą wspierać pracowników w tym okresie życia?…",
+   "url": "https://ciop-11-12.ppv-conference.com/",
+   "issue": "Newsletter CIOP-PIB BHP 12/2026",
+   "issueUrl": "https://www.ciop.pl/CIOPPortalWAR/static/pz_ciop/newsletter/bhp/2026/12/newsletter-bhp202612s.html",
+   "date": "2026-12-01",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "67eec87c21d0",
+   "src": "ciop",
+   "cat": "wiedza",
+   "title": "8 sierpnia – nowy Europejski Dzień Pamięci Ofiar Wypadków przy Pracy",
+   "lead": "Od 2027 r. Europejski Dzień Pamięci Ofiar Wypadków przy Pracy będzie obchodzony w Unii Europejskiej 8 sierpnia. Datę wybrano, aby upamiętnić katastrofę górniczą w Marcinelle w Belgii z 1956 r., w której zginęło 262 górników. Wspólną deklarację ustanawiającą ten dzień podpisały Komisja Europejska, Parlament Europejski…",
+   "url": "https://osha.europa.eu/en/oshnews/8-august-established-european-day-remembrance-victims-accidents-work?euosha_campaign=sm_general",
+   "issue": "Newsletter CIOP-PIB BHP 12/2026",
+   "issueUrl": "https://www.ciop.pl/CIOPPortalWAR/static/pz_ciop/newsletter/bhp/2026/12/newsletter-bhp202612s.html",
+   "date": "2026-12-01",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "e529370b0ad7",
+   "src": "ciop",
+   "cat": "wiedza",
+   "title": "Szkolenia CIOP-PIB w styczniu i lutym 2027 r. – trwają zapisy",
+   "lead": "Chcesz dobrze rozpocząć nowy rok i poszerzyć swoje kompetencje zawodowe? Nasze szkolenia to świetny sposób na pogłębienie wiedzy i doskonalenie praktycznych umiejętności w zakresie bhp. W styczniu i lutym 2027 r. zapraszamy na pięć szkoleń:",
+   "url": "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P23400115881398244087678&html_tresc_root_id=28413&html_tresc_id=28416&html_klucz=28413&html_klucz_spis",
+   "issue": "Newsletter CIOP-PIB BHP 12/2026",
+   "issueUrl": "https://www.ciop.pl/CIOPPortalWAR/static/pz_ciop/newsletter/bhp/2026/12/newsletter-bhp202612s.html",
+   "date": "2026-12-01",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "6160b890749f",
+   "src": "ciop",
+   "cat": "wiedza",
+   "title": "Studia podyplomowe CIOP-PIB – rozpocznij naukę w kwietniu 2027 r.",
+   "lead": "Trwa rekrutacja na studia podyplomowe \"Bezpieczeństwo i ochrona człowieka w środowisku pracy\" prowadzone w CIOP-PIB. Studia są skierowane do osób, które chcą poszerzyć swoją wiedzę i rozwinąć praktyczne umiejętności w zakresie bhp. Zajęcia rozpoczną się 16 kwietnia 2027 r. i będą prowadzone w trybie hybrydowym …",
+   "url": "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P23400115881398244087678&html_tresc_root_id=28413&html_tresc_id=15&html_klucz=28413&html_klucz_spis",
+   "issue": "Newsletter CIOP-PIB BHP 12/2026",
+   "issueUrl": "https://www.ciop.pl/CIOPPortalWAR/static/pz_ciop/newsletter/bhp/2026/12/newsletter-bhp202612s.html",
+   "date": "2026-12-01",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "e1ce721908d5",
+   "src": "ciopchem",
+   "cat": "chemia",
+   "title": "Nowe klasy zagrożeń CLP już obowiązują – sprawdź swoje karty charakterystyki.",
+   "lead": "Od 1 listopada 2026 r. w całej UE zakończył się okres przejściowy dla substancji chemicznych obecnych już na rynku. Na etykietach i w kartach charakterystyki (SDS) obowiązują nowe zwroty EUH określające m.in. substancje zaburzające gospodarkę hormonalną (ED) oraz trwałe i mobilne w środowisku (PBT, PMT).",
+   "url": "https://echa.europa.eu/pl/new-hazard-classes-2023",
+   "issue": "Newsletter CIOP-PIB Chemia i pyły 12/2026 · Aktualności",
+   "issueUrl": "https://www.ciop.pl/CIOPPortalWAR/static/pz_ciop/newsletter/chempyl/2026/12/newsletter-202612s.html",
+   "date": "2026-12-01",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "cedb727897af",
+   "src": "ciopchem",
+   "cat": "chemia",
+   "title": "Zachęcamy do zapoznania się z materiałem informacyjnym Państwowej Inspekcji Pracy PIP „Zagrożenie czynnikami chemicznymi w miejscu pracy ”…",
+   "lead": "Zachęcamy do zapoznania się z materiałem informacyjnym Państwowej Inspekcji Pracy PIP „Zagrożenie czynnikami chemicznymi w miejscu pracy ” udostępnionym w listopadzie b.r. w zakładce Publikacje do pobrania - Dla pracodawców.",
+   "url": "https://www.pip.gov.pl/publikacje/publikacje-dla-pracodawcow/zagrozenie-czynnikami-chemicznymi-w-miejscu-pracy",
+   "issue": "Newsletter CIOP-PIB Chemia i pyły 12/2026 · Aktualności",
+   "issueUrl": "https://www.ciop.pl/CIOPPortalWAR/static/pz_ciop/newsletter/chempyl/2026/12/newsletter-202612s.html",
+   "date": "2026-12-01",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "4f8056a2726b",
+   "src": "ciopchem",
+   "cat": "chemia",
+   "title": "Zachęcamy do zapoznania się z filmem Europejskiej Agencji Chemikaliów ECHA, pt.",
+   "lead": "„How does classification and labelling of chemicals work in the EU?”, o tym w jaki sposób klasyfikuje się i oznakowuje substancje chemiczne w Unii Europejskiej oraz co się dzieje, gdy konieczna jest zharmonizowana klasyfikacja. Film udostępniono na kanale youtube EUchemicals.",
+   "url": "https://www.youtube.com/watch?v=qLWfiYZxEho",
+   "issue": "Newsletter CIOP-PIB Chemia i pyły 12/2026 · Aktualności",
+   "issueUrl": "https://www.ciop.pl/CIOPPortalWAR/static/pz_ciop/newsletter/chempyl/2026/12/newsletter-202612s.html",
+   "date": "2026-12-01",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "f46283bbdfb5",
+   "src": "ciopchem",
+   "cat": "chemia",
+   "title": "Zachęcamy do zapoznania się z nowymi materiałami w bazie wiedzy CHEMPYŁ w zakładce DOBRE PRAKTYKI.",
+   "lead": "",
+   "url": "https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P14400132071346315291310&html_tresc_root_id=16487&html_tresc_id=1924&html_klucz=16487&html_klucz_spis=16487",
+   "issue": "Newsletter CIOP-PIB Chemia i pyły 12/2026 · CHEMPYŁ",
+   "issueUrl": "https://www.ciop.pl/CIOPPortalWAR/static/pz_ciop/newsletter/chempyl/2026/12/newsletter-202612s.html",
+   "date": "2026-12-01",
+   "seen": "2026-12-14"
+  },
+  {
+   "id": "79f95937c582",
+   "src": "ciopchem",
+   "cat": "chemia",
+   "title": "Zadbaj o higienę rąk – sezon grypowy trwa!",
+   "lead": "W okresie wzmożonych zachorowań na grypę pamiętajmy o regularnym i dokładnym myciu rąk. To prosty sposób na usunięcie wirusów i ograniczenie ryzyka zakażenia oraz przenoszenia infekcji na innych. Zachęcamy do obejrzenia filmu instruktażowego „Jak prawidłowo myć ręce”.",
+   "url": "https://www.youtube.com/watch?v=6_l82yUpFnM",
+   "issue": "Newsletter CIOP-PIB Chemia i pyły 12/2026 · BIOINFO",
+   "issueUrl": "https://www.ciop.pl/CIOPPortalWAR/static/pz_ciop/newsletter/chempyl/2026/12/newsletter-202612s.html",
+   "date": "2026-12-01",
+   "seen": "2026-12-14"
   },
   {
    "id": "aed5d3edc9f6",
@@ -2014,6 +2148,7 @@
   "861514b12028",
   "8b3b0779794f",
   "8b509084dcb3",
+  "8fa960615dd2",
   "8fe30a9f525b",
   "9009e6014aa0",
   "92b86930b4fa",
