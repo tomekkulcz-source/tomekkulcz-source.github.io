@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T21:21:48Z",
+ "generatedAt": "2026-12-16T00:38:07Z",
  "sources": [
   {
    "id": "du",
@@ -10,8 +10,8 @@
    "cat": "przepisy",
    "ok": true,
    "found": 5,
-   "new": 1,
-   "lastOk": "2026-12-14",
+   "new": 0,
+   "lastOk": "2026-12-16",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-14",
+   "lastOk": "2026-12-16",
    "primed": true
   },
   {
@@ -33,9 +33,9 @@
    "home": "https://www.pip.gov.pl/",
    "cat": "pip",
    "ok": true,
-   "found": 0,
-   "new": 0,
-   "lastOk": "2026-12-14",
+   "found": 8,
+   "new": 2,
+   "lastOk": "2026-12-16",
    "primed": true
   },
   {
@@ -46,8 +46,8 @@
    "cat": "wiedza",
    "ok": true,
    "found": 21,
-   "new": 5,
-   "lastOk": "2026-12-14",
+   "new": 0,
+   "lastOk": "2026-12-16",
    "primed": true
   },
   {
@@ -58,8 +58,8 @@
    "cat": "chemia",
    "ok": true,
    "found": 17,
-   "new": 5,
-   "lastOk": "2026-12-14",
+   "new": 0,
+   "lastOk": "2026-12-16",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-14",
+   "lastOk": "2026-12-16",
    "primed": true
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-14",
+   "lastOk": "2026-12-16",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-14",
+   "lastOk": "2026-12-16",
    "primed": true
   },
   {
@@ -106,8 +106,8 @@
    "cat": "ue",
    "ok": true,
    "found": 10,
-   "new": 0,
-   "lastOk": "2026-12-14",
+   "new": 1,
+   "lastOk": "2026-12-16",
    "primed": true
   },
   {
@@ -117,13 +117,53 @@
    "home": "https://www.gov.pl/web/kgpsp",
    "cat": "ppoz",
    "ok": true,
-   "found": 1,
-   "new": 0,
-   "lastOk": "2026-12-14",
+   "found": 2,
+   "new": 1,
+   "lastOk": "2026-12-16",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "6214ba668367",
+   "src": "osha",
+   "cat": "ue",
+   "title": "Managing psychosocial risks at work: what drives action and what holds businesses back?",
+   "lead": "Almost one in three EU workers experience stress, anxiety or depression caused or made worse by work. Yet, despite growing awareness, many organisations still struggle to translate this awareness into effective prevention. A new OSHwiki article explores the key drivers of psychosocial risk management, from legal…",
+   "url": "https://osha.europa.eu/en/oshnews/managing-psychosocial-risks-work-what-drives-action-and-what-holds-businesses-back",
+   "date": "2026-12-16",
+   "seen": "2026-12-16"
+  },
+  {
+   "id": "8a6958ee5790",
+   "src": "pip",
+   "cat": "pip",
+   "title": "Inspekcja Pracy pomaga bezpłatnie. Uwaga na oszustów!",
+   "lead": "W ostatnich tygodniach odnotowaliśmy przypadki podszywania się pod pracowników Państwowej Inspekcji Pracy. Nieznane osoby, powołując się na związki z Państwową Inspekcją Pracy, podejmują kontakt telefoniczny i informują o konieczności uzyskania dokumentacji oraz certyfikatów związanych ze szkoleniami BHP, co wymaga…",
+   "url": "https://www.pip.gov.pl/aktualnosci/inspekcja-pracy-pomaga-bezplatnie-uwaga-na-oszustow",
+   "date": "2026-12-15",
+   "seen": "2026-12-16"
+  },
+  {
+   "id": "203b16a2fc8f",
+   "src": "psp",
+   "cat": "ppoz",
+   "title": "Spotkanie opłatkowe funkcjonariuszy i pracowników cywilnych Komendy Głównej Państwowej Straży Pożarnej",
+   "lead": "",
+   "url": "https://www.gov.pl/web/kgpsp/spotkanie-oplatkowe-funkcjonariuszy-i-pracownikow-cywilnych-komendy-glownej-panstwowej-strazy-pozarnej",
+   "date": "2026-12-14",
+   "seen": "2026-12-16"
+  },
+  {
+   "id": "71fae63d1f87",
+   "src": "pip",
+   "cat": "pip",
+   "title": "Poznaliśmy laureatów konkursu „Najaktywniejszy Społeczny Inspektor Pracy”",
+   "lead": "Uroczysta gala podsumowująca tegoroczną edycję konkursu odbyła się w Ośrodku Szkolenia Państwowej Inspekcji Pracy im. Profesora Jana Rosnera we Wrocławiu i stała się okazją do debaty o wyzwaniach, jakie przed ochroną pracy stawiają automatyzacja oraz sztuczna inteligencja.",
+   "url": "https://www.pip.gov.pl/aktualnosci/poznalismy-laureatow-konkursu-najaktywniejszy-spoleczny-inspektor-pracy",
+   "date": "2026-12-11",
+   "seen": "2026-12-16"
+  },
   {
    "id": "82a1b5dead7b",
    "src": "du",
@@ -2139,6 +2179,7 @@
   "79858158de0a",
   "7db47b2adb91",
   "7df6552bd79f",
+  "7e798075868e",
   "7f2241db5f13",
   "7f46b2eb75cc",
   "7f4740b588e8",
