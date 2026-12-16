@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T00:38:07Z",
+ "generatedAt": "2026-12-16T15:33:48Z",
  "sources": [
   {
    "id": "du",
@@ -32,9 +32,8 @@
    "full": "Państwowa Inspekcja Pracy",
    "home": "https://www.pip.gov.pl/",
    "cat": "pip",
-   "ok": true,
-   "found": 8,
-   "new": 2,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
    "lastOk": "2026-12-16",
    "primed": true
   },
@@ -106,7 +105,7 @@
    "cat": "ue",
    "ok": true,
    "found": 10,
-   "new": 1,
+   "new": 0,
    "lastOk": "2026-12-16",
    "primed": true
   },
@@ -118,7 +117,7 @@
    "cat": "ppoz",
    "ok": true,
    "found": 2,
-   "new": 1,
+   "new": 0,
    "lastOk": "2026-12-16",
    "primed": true
   }
