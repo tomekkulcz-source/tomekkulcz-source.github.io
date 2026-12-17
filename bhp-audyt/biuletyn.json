@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T15:33:48Z",
+ "generatedAt": "2026-12-17T11:10:08Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 5,
    "new": 0,
-   "lastOk": "2026-12-16",
+   "lastOk": "2026-12-17",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-16",
+   "lastOk": "2026-12-17",
    "primed": true
   },
   {
@@ -32,9 +32,10 @@
    "full": "Państwowa Inspekcja Pracy",
    "home": "https://www.pip.gov.pl/",
    "cat": "pip",
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "lastOk": "2026-12-16",
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "lastOk": "2026-12-17",
    "primed": true
   },
   {
@@ -46,7 +47,7 @@
    "ok": true,
    "found": 21,
    "new": 0,
-   "lastOk": "2026-12-16",
+   "lastOk": "2026-12-17",
    "primed": true
   },
   {
@@ -58,7 +59,7 @@
    "ok": true,
    "found": 17,
    "new": 0,
-   "lastOk": "2026-12-16",
+   "lastOk": "2026-12-17",
    "primed": true
   },
   {
@@ -70,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-16",
+   "lastOk": "2026-12-17",
    "primed": true
   },
   {
@@ -82,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-16",
+   "lastOk": "2026-12-17",
    "primed": true
   },
   {
@@ -94,7 +95,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-16",
+   "lastOk": "2026-12-17",
    "primed": true
   },
   {
@@ -106,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-16",
+   "lastOk": "2026-12-17",
    "primed": true
   },
   {
@@ -118,7 +119,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-16",
+   "lastOk": "2026-12-17",
    "primed": true
   }
  ],
