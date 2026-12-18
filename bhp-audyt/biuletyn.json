@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T11:10:08Z",
+ "generatedAt": "2026-12-18T10:44:00Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 5,
    "new": 0,
-   "lastOk": "2026-12-17",
+   "lastOk": "2026-12-18",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-17",
+   "lastOk": "2026-12-18",
    "primed": true
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-17",
+   "lastOk": "2026-12-18",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 21,
    "new": 0,
-   "lastOk": "2026-12-17",
+   "lastOk": "2026-12-18",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 17,
    "new": 0,
-   "lastOk": "2026-12-17",
+   "lastOk": "2026-12-18",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-17",
+   "lastOk": "2026-12-18",
    "primed": true
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-17",
+   "lastOk": "2026-12-18",
    "primed": true
   },
   {
@@ -93,9 +93,9 @@
    "home": "https://www.zus.pl/",
    "cat": "wiadomosci",
    "ok": true,
-   "found": 0,
-   "new": 0,
-   "lastOk": "2026-12-17",
+   "found": 1,
+   "new": 1,
+   "lastOk": "2026-12-18",
    "primed": true
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-17",
+   "lastOk": "2026-12-18",
    "primed": true
   },
   {
@@ -117,13 +117,33 @@
    "home": "https://www.gov.pl/web/kgpsp",
    "cat": "ppoz",
    "ok": true,
-   "found": 2,
-   "new": 0,
-   "lastOk": "2026-12-17",
+   "found": 3,
+   "new": 1,
+   "lastOk": "2026-12-18",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "edffde1df63b",
+   "src": "zus",
+   "cat": "wiadomosci",
+   "title": "Poślizgnąłeś się na oblodzonej nawierzchni? Od miejsca wypadku może zależeć to, jakie świadczenia otrzymasz z ZUS",
+   "lead": "",
+   "url": "https://www.zus.pl/-/po%C5%9Blizgn%C4%85%C5%82e%C5%9B-si%C4%99-na-oblodzonej-nawierzchni-od-miejsca-wypadku-mo%C5%BCe-zale%C5%BCe%C4%87-to-jakie-%C5%9Bwiadczenia-otrzymasz-z-zus",
+   "date": "2026-12-17",
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "614630861ba8",
+   "src": "psp",
+   "cat": "ppoz",
+   "title": "Grudniowy Przegląd Pożarniczy",
+   "lead": "",
+   "url": "https://www.gov.pl/web/kgpsp/grudniowy-przeglad-pozarniczy",
+   "date": "2026-12-17",
+   "seen": "2026-12-18"
+  },
   {
    "id": "6214ba668367",
    "src": "osha",
@@ -2099,6 +2119,7 @@
   "0abd279aeb99",
   "0bd95bc0165e",
   "0cbf706acf28",
+  "0d729945f554",
   "0dbf9aff8d56",
   "0e366aa1d620",
   "1286e6f37112",
@@ -2236,6 +2257,7 @@
   "cd1b99d7a663",
   "ce3f57ad48ac",
   "ce63f8d24eeb",
+  "cead4cf2bf2e",
   "cfe261790c1e",
   "d09d96ef24e0",
   "d1499f320cc1",
