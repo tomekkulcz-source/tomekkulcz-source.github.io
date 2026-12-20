@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T10:15:28Z",
+ "generatedAt": "2026-12-20T10:17:30Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 5,
    "new": 0,
-   "lastOk": "2026-12-19",
+   "lastOk": "2026-12-20",
    "primed": true
   },
   {
@@ -21,9 +21,9 @@
    "home": "https://legislacja.gov.pl/",
    "cat": "projekty",
    "ok": true,
-   "found": 0,
-   "new": 0,
-   "lastOk": "2026-12-19",
+   "found": 11,
+   "new": 4,
+   "lastOk": "2026-12-20",
    "primed": true
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-19",
+   "lastOk": "2026-12-20",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 21,
    "new": 0,
-   "lastOk": "2026-12-19",
+   "lastOk": "2026-12-20",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 17,
    "new": 0,
-   "lastOk": "2026-12-19",
+   "lastOk": "2026-12-20",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-19",
+   "lastOk": "2026-12-20",
    "primed": true
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-19",
+   "lastOk": "2026-12-20",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 1,
    "new": 0,
-   "lastOk": "2026-12-19",
+   "lastOk": "2026-12-20",
    "primed": true
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-19",
+   "lastOk": "2026-12-20",
    "primed": true
   },
   {
@@ -119,7 +119,7 @@
    "ok": true,
    "found": 3,
    "new": 0,
-   "lastOk": "2026-12-19",
+   "lastOk": "2026-12-20",
    "primed": true
   }
  ],
@@ -153,6 +153,17 @@
    "url": "https://osha.europa.eu/en/oshnews/managing-psychosocial-risks-work-what-drives-action-and-what-holds-businesses-back",
    "date": "2026-12-16",
    "seen": "2026-12-16"
+  },
+  {
+   "seen": "2026-12-20",
+   "id": "093452b3fca5",
+   "src": "rcl",
+   "cat": "projekty",
+   "title": "Projekt rozporządzenia Ministra Zdrowia w sprawie wykazu leków stosowanych w leczeniu chorób wywołanych narażeniem na działanie azbestu",
+   "lead": "Wnioskodawca: Minister Zdrowia. Utworzony 15.12.2026.",
+   "url": "https://legislacja.gov.pl/projekt/12417957",
+   "date": "2026-12-15",
+   "modified": "2026-12-15"
   },
   {
    "id": "8a6958ee5790",
@@ -460,6 +471,17 @@
    "seen": "2026-12-01"
   },
   {
+   "seen": "2026-12-20",
+   "id": "b20fa9570f4c",
+   "src": "rcl",
+   "cat": "projekty",
+   "title": "Projekt rozporządzenia Ministra Infrastruktury zmieniającego rozporządzenie w sprawie warunków technicznych dozoru technicznego dla specjalistycznych urządzeń ciśnieniowych",
+   "lead": "Wnioskodawca: Minister Infrastruktury. Utworzony 27.11.2026.",
+   "url": "https://legislacja.gov.pl/projekt/12417309",
+   "date": "2026-11-27",
+   "modified": "2026-11-27"
+  },
+  {
    "id": "2d9b08e2ced6",
    "src": "udt",
    "cat": "wiadomosci",
@@ -583,6 +605,17 @@
    "seen": "2026-11-20"
   },
   {
+   "seen": "2026-12-20",
+   "id": "a6c28d1bfbdb",
+   "src": "rcl",
+   "cat": "projekty",
+   "title": "Projekt rozporządzenia Ministra Spraw Wewnętrznych i Administracji oraz Ministra Sprawiedliwości zmieniającego rozporządzenie w sprawie warunków przewozu osób pojazdami Policji, Straży Granicznej, Służby Więziennej oraz jednostek ochrony przeciwpożarowej",
+   "lead": "Wnioskodawca: Minister Spraw Wewnętrznych i Administracji. Utworzony 18.11.2026; ostatnia zmiana 17.12.2026.",
+   "url": "https://legislacja.gov.pl/projekt/12416907",
+   "date": "2026-11-18",
+   "modified": "2026-12-17"
+  },
+  {
    "id": "4aa77354dfa3",
    "src": "pip",
    "cat": "pip",
@@ -611,6 +644,17 @@
    "url": "https://osha.europa.eu/en/oshnews/new-eige-poster-exhibition-highlights-violence-against-women-workplace-issue",
    "date": "2026-11-16",
    "seen": "2026-11-16"
+  },
+  {
+   "seen": "2026-12-20",
+   "id": "a1c2cc1fe133",
+   "src": "rcl",
+   "cat": "projekty",
+   "title": "Projekt rozporządzenia Ministra Sprawiedliwości w sprawie zadań służby medycyny pracy wynikających ze specyfiki ryzyka zawodowego w jednostkach organizacyjnych Służby Więziennej",
+   "lead": "Wnioskodawca: Minister Sprawiedliwości. Utworzony 12.11.2026; ostatnia zmiana 10.12.2026.",
+   "url": "https://legislacja.gov.pl/projekt/12416703",
+   "date": "2026-11-12",
+   "modified": "2026-12-10"
   },
   {
    "id": "bc66639ec3c2",
@@ -956,10 +1000,10 @@
    "src": "rcl",
    "cat": "projekty",
    "title": "Rozporządzenie Ministra Finansów i Gospodarki uchylające rozporządzenie w sprawie zasadniczych wymagań dla maszyn",
-   "lead": "Wnioskodawca: Minister Finansów i Gospodarki. Utworzony 26.10.2026.",
+   "lead": "Wnioskodawca: Minister Finansów i Gospodarki. Utworzony 26.10.2026; ostatnia zmiana 30.11.2026.",
    "url": "https://legislacja.gov.pl/projekt/12416103",
    "date": "2026-10-26",
-   "modified": "2026-10-26"
+   "modified": "2026-11-30"
   },
   {
    "id": "b9ed270a3491",
@@ -1800,10 +1844,10 @@
    "src": "rcl",
    "cat": "projekty",
    "title": "Projekt rozporządzenia Ministra Rodziny, Pracy i Polityki Społecznej zmieniającego rozporządzenie w sprawie najwyższych dopuszczalnych stężeń i natężeń czynników szkodliwych dla zdrowia w środowisku pracy",
-   "lead": "Wnioskodawca: Minister Rodziny, Pracy i Polityki Społecznej. Utworzony 27.07.2026.",
+   "lead": "Wnioskodawca: Minister Rodziny, Pracy i Polityki Społecznej. Utworzony 27.07.2026; ostatnia zmiana 10.12.2026.",
    "url": "https://legislacja.gov.pl/projekt/12412852",
    "date": "2026-07-27",
-   "modified": "2026-07-27"
+   "modified": "2026-12-10"
   },
   {
    "id": "f61adf75d2c8",
@@ -2060,10 +2104,10 @@
    "src": "rcl",
    "cat": "projekty",
    "title": "Projekt rozporządzenia Ministra Finansów i Gospodarki w sprawie warunków technicznych dozoru technicznego jakie powinny spełniać rurociągi przesyłowe transportujące materiały niebezpieczne o właściwościach trujących, żrących i palnych",
-   "lead": "Wnioskodawca: Minister Finansów i Gospodarki. Utworzony 30.04.2026.",
+   "lead": "Wnioskodawca: Minister Finansów i Gospodarki. Utworzony 30.04.2026; ostatnia zmiana 04.12.2026.",
    "url": "https://legislacja.gov.pl/projekt/12409800",
    "date": "2026-04-30",
-   "modified": "2026-04-30"
+   "modified": "2026-12-04"
   },
   {
    "seen": "2026-10-10",
