@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T12:09:00Z",
+ "generatedAt": "2026-12-22T11:55:27Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 5,
    "new": 0,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "primed": true
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 21,
    "new": 0,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 17,
    "new": 0,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "primed": true
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "primed": true
   },
   {
@@ -95,7 +95,7 @@
    "ok": true,
    "found": 1,
    "new": 0,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "primed": true
   },
   {
@@ -107,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "primed": true
   },
   {
@@ -117,9 +117,9 @@
    "home": "https://www.gov.pl/web/kgpsp",
    "cat": "ppoz",
    "ok": true,
-   "found": 3,
+   "found": 2,
    "new": 0,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "primed": true
   }
  ],
@@ -2158,6 +2158,7 @@
   "01bff9ed6f4a",
   "02b5607e1bca",
   "0553c1c5af34",
+  "07868e05484b",
   "081801f84b88",
   "0831d874b295",
   "0abd279aeb99",
@@ -2183,6 +2184,7 @@
   "26fdb53e6c63",
   "2922e51af87f",
   "2996a3cf6d79",
+  "2a07c345e493",
   "3026c9ea4c60",
   "30dded271949",
   "31ea1ea974d5",
@@ -2268,6 +2270,7 @@
   "a139ef0e16b8",
   "a2df7b97f937",
   "a35cd1ee67b6",
+  "a73f40ac07d6",
   "a99416ba801e",
   "ad53b9786341",
   "b0b7d986ce20",
