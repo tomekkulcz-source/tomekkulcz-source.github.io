@@ -19,9 +19,17 @@
   ol{margin:0;padding:0;list-style:none;counter-reset:p}
   li{position:relative;padding-left:44px;margin:7px 0}
   li .n{position:absolute;left:0;top:0;font-variant-numeric:tabular-nums;color:var(--soft);font-size:14px}
-  .tel a{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+  .tel a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
   .tel a:first-child{border-top:0}
-  .tel b{color:var(--acc);white-space:nowrap}
+  .tel span{min-width:0;overflow-wrap:anywhere}
+  .tel small{display:block;color:var(--soft);font-size:14px;line-height:1.4}
+  .tel b{color:var(--acc);text-align:right;flex:none;max-width:56%;overflow-wrap:anywhere}
+  .toc{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .toc summary{padding:12px 16px;font-weight:600;cursor:pointer}
+  .toc button,.gotel{font:inherit;color:var(--ink);background:none;border:0;border-top:1px solid var(--line);display:block;width:100%;text-align:left;padding:11px 16px;cursor:pointer}
+  .gotel{margin-top:10px;background:var(--acc-soft);border:0;border-radius:12px;font-weight:600;color:var(--acc)}
+  li{overflow-wrap:anywhere}
+  section{scroll-margin-top:10px}
   .foot{color:var(--soft);font-size:13px;margin-top:18px}
   .short{margin-top:14px;padding:10px 14px;border-radius:12px;background:var(--acc-soft);font-size:14px}
   .more{color:var(--soft);font-size:13px;margin-top:6px;padding-left:44px}
@@ -45,21 +53,62 @@
     }
     return JSON.parse(new TextDecoder().decode(raw));
   }
+  /* wersja 2 kodu: punkty kreatora są w pliku instrukcje.json (bloki zaszyfrowane kluczem z kodu); w kodzie ich numery i własny tekst instrukcji */
+  async function bloki(keys){
+    const te = new TextEncoder(), sha = async t=>new Uint8Array(await crypto.subtle.digest('SHA-256', te.encode(t))), out = [];
+    if(!keys.length) return out;
+    if(typeof DecompressionStream==='undefined') throw new Error('Ta przeglądarka jest za stara, żeby otworzyć kod. Zaktualizuj system telefonu albo użyj innej przeglądarki.');
+    const pobierz = async c=>{ const r = await fetch('instrukcje.json', {cache:c}); if(!r.ok) throw 0; return r.json(); };
+    let F = null, ids = [];
+    for(const k of keys) ids.push([...(await sha('i:'+k))].map(x=>x.toString(16).padStart(2,'0')).join('').slice(0,12));
+    try{ F = await pobierz('default'); if(ids.some(i=>!F[i])) F = await pobierz('reload'); }catch(e){ throw new Error('Nie udało się pobrać treści instrukcji. Sprawdź połączenie z internetem i zeskanuj kod ponownie.'); }
+    for(let i=0;i<keys.length;i++){
+      if(!F[ids[i]]) throw new Error('Brakuje części treści tej instrukcji. Skorzystaj z wersji wywieszonej na stanowisku i zgłoś to przełożonemu.');
+      const key = await crypto.subtle.importKey('raw', await sha('k:'+keys[i]), 'AES-GCM', false, ['decrypt']);
+      const z = await crypto.subtle.decrypt({name:'AES-GCM', iv:new Uint8Array(12)}, key, bytes(F[ids[i]]));
+      out.push(...JSON.parse(new TextDecoder().decode(await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer())));
+    }
+    return out;
+  }
+  function rozwin(d, L){
+    const zla = ()=>{ throw new Error('Kod jest uszkodzony. Zeskanuj go ponownie.'); };
+    const nr = i=>Number.isInteger(i) && typeof L[i]==='string' ? L[i] : zla();
+    const dot = t=>/[.!?:;…]$/.test(t) ? t : t+'.';
+    const pkt = x=>typeof x==='number' ? [dot(nr(x))] : typeof x==='string' ? [dot(x)] : !Array.isArray(x) ? [] :
+      x.some(y=>typeof y==='string') ? [dot(x.map(y=>typeof y==='number' ? nr(y) : typeof y==='string' ? y : '').join(''))] :
+      Array.from({length:Math.min(500, x[1]>0 ? x[1] : 0)}, (_, i)=>dot(nr(x[0]+i)));
+    d.s = (Array.isArray(d.s)?d.s:[]).map(x=>Array.isArray(x) ? [typeof x[0]==='number' ? nr(x[0]) : x[0], (Array.isArray(x[1])?x[1]:[]).flatMap(pkt), x[2], x[3]] : x);
+    d.ph = (Array.isArray(d.ph)?d.ph:[]).map(x=>typeof x==='number' ? nr(x) : x);
+  }
+  /* „Przełożony: Jan Kowalski (kierownik) — +48 600 100 200 wewn. 11” → etykieta, osoba, numer, dopisek (jak insPhone w aplikacji) */
+  function telefon(t){
+    const k = t.indexOf(':'), v = k>0 ? t.slice(k+1).trim() : t, nr = (v.match(/\+?\d[\d ()-]*\d/g)||[]).find(x=>x.replace(/\D/g,'').length>=3);
+    if(!nr) return '<a><span>'+esc(t)+'</span></a>';
+    const i = v.indexOf(nr), who = v.slice(0,i).replace(/[\s—–,-]+$/,'').trim(), ext = v.slice(i+nr.length).trim();
+    return '<a href="tel:'+esc(nr.replace(/[^\d+]/g,''))+'"><span>'+esc(k>0 ? t.slice(0,k) : who)+(k>0&&who ? '<small>'+esc(who)+'</small>' : '')+'</span><b>'+esc(nr.trim())+(ext ? '<small>'+esc(ext)+'</small>' : '')+'</b></a>';
+  }
   try{
     const h = decodeURIComponent(location.hash.slice(1));
     if(!h) throw new Error('Brak treści w kodzie. Zeskanuj kod ponownie.');
     const d = await unpack(h);
-    if(d.k!=='ins') throw new Error('Nieznany rodzaj kodu.');
+    if(!d || typeof d!=='object' || d.k!=='ins') throw new Error('Nieznany rodzaj kodu.');
+    if(d.v===2) rozwin(d, await bloki((Array.isArray(d.b)?d.b:[]).filter(x=>typeof x==='string').slice(0,80)));
+    /* SKR 14.12.2026: pole spoza tekstu/liczby (obiekt, lista) — puste, nie „[object Object]”; liczniki ujemne = 0 */
+    const txt = v=>typeof v==='string' ? v : typeof v==='number' && isFinite(v) ? String(v) : '';
+    const cnt = v=>Math.max(0, parseInt(v,10)||0);
+    d.t = txt(d.t); d.c = txt(d.c); d.n = txt(d.n); d.d = txt(d.d); d.r = txt(d.r);
     /* SEC: liczby z kodu QR jako liczby, teksty jako teksty — zabezpieczenie przed wstrzyknięciem HTML */
-    d.s = (Array.isArray(d.s)?d.s:[]).map(x=>Array.isArray(x)?[String(x[0]==null?'':x[0]), Array.isArray(x[1])?x[1].map(v=>String(v==null?'':v)):[], parseInt(x[2],10)||0, parseInt(x[3],10)||0]:['',[],0,0]);
-    d.ph = (Array.isArray(d.ph)?d.ph:[]).map(v=>String(v==null?'':v));
+    d.s = (Array.isArray(d.s)?d.s:[]).map(x=>Array.isArray(x)?[txt(x[0]), Array.isArray(x[1])?x[1].map(txt).filter(Boolean):[], cnt(x[2]), cnt(x[3])]:['',[],0,0]);
+    d.ph = (Array.isArray(d.ph)?d.ph:[]).map(txt).filter(Boolean);
     document.title = d.t || 'Instrukcja BHP';
     app.innerHTML = '<span class="kick">Instrukcja BHP</span><h1>'+esc(d.t)+'</h1>'
       +'<div class="meta">'+[d.c, d.n?'nr '+d.n:'', d.d?'wprowadzona '+fmt(d.d):'', d.r?'przegląd '+fmt(d.r):''].filter(Boolean).map(x=>'<span>'+esc(x)+'</span>').join('')+'</div>'
       +(d.sk ? '<div class="short">To skrót instrukcji — najważniejsze punkty: środki ochrony, czynności przed pracą, czynności zabronione i postępowanie w sytuacjach awaryjnych. Pełna treść jest wywieszona na stanowisku pracy.</div>' : '')
-      +(d.s||[]).map((s,i)=>{ const n = s[3]||(i+1); return '<section><h2>'+n+'. '+esc(s[0])+'</h2><ol>'+(s[1]||[]).map((p,j)=>'<li><span class="n">'+n+'.'+(j+1)+'</span>'+esc(p)+'</li>').join('')+'</ol>'+(s[2] ? '<div class="more">… oraz '+s[2]+' '+(s[2]===1?'punkt':(s[2]%10>=2&&s[2]%10<=4&&(s[2]%100<10||s[2]%100>=20)?'punkty':'punktów'))+' w pełnej instrukcji</div>' : '')+'</section>'; }).join('')
-      +((d.ph||[]).length ? '<section class="tel"><h2>Telefony alarmowe</h2>'+d.ph.map(t=>{ const k = t.indexOf(':'); const lbl = k>0 ? t.slice(0,k) : t, num = k>0 ? t.slice(k+1).trim() : ''; const dial = num.replace(/[^\d+]/g,''); return dial ? '<a href="tel:'+esc(dial)+'"><span>'+esc(lbl)+'</span><b>'+esc(num)+'</b></a>' : '<a><span>'+esc(t)+'</span></a>'; }).join('')+'</section>' : '')
-      +'<p class="foot">Treść zapisana w kodzie QR w dniu utworzenia kodu. W razie wątpliwości obowiązuje wersja instrukcji wywieszona na stanowisku pracy. Instrukcję wydaje pracodawca na podstawie art. 237⁴ § 2 Kodeksu pracy.</p>';
+      +(d.s.length>3 ? '<details class="toc"><summary>Spis rozdziałów</summary>'+d.s.map((s,i)=>'<button type="button" data-r="'+i+'">'+(s[3]||(i+1))+'. '+esc(s[0])+'</button>').join('')+'</details>'+(d.ph.length ? '<button type="button" class="gotel" data-r="tel">Telefony alarmowe i osoby do kontaktu</button>' : '') : '')
+      +(d.s||[]).map((s,i)=>{ const n = s[3]||(i+1); return '<section id="r'+i+'"><h2>'+n+'. '+esc(s[0])+'</h2><ol>'+(s[1]||[]).map((p,j)=>'<li><span class="n">'+n+'.'+(j+1)+'</span>'+esc(p)+'</li>').join('')+'</ol>'+(s[2] ? '<div class="more">… oraz '+s[2]+' '+(s[2]===1?'punkt':(s[2]%10>=2&&s[2]%10<=4&&(s[2]%100<10||s[2]%100>=20)?'punkty':'punktów'))+' w pełnej instrukcji</div>' : '')+'</section>'; }).join('')
+      +((d.ph||[]).length ? '<section class="tel" id="rtel"><h2>Telefony alarmowe</h2>'+d.ph.map(telefon).join('')+'</section>' : '')
+      +'<p class="foot">Treść z dnia utworzenia kodu QR. W razie wątpliwości obowiązuje wersja instrukcji wywieszona na stanowisku pracy. Instrukcję wydaje pracodawca na podstawie art. 237⁴ § 2 Kodeksu pracy.</p>';
+    if(app.querySelectorAll) app.querySelectorAll('[data-r]').forEach(b=>b.addEventListener('click', ()=>{ const e = document.getElementById('r'+b.dataset.r); if(e) e.scrollIntoView({behavior:'smooth', block:'start'}); }));
   }catch(e){
     app.innerHTML = '<div class="err"><b>Nie udało się otworzyć instrukcji.</b><br>'+esc(e.message||e)+'</div>';
   }
