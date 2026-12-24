@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T11:43:58Z",
+ "generatedAt": "2026-12-24T11:51:33Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 5,
    "new": 0,
-   "lastOk": "2026-12-23",
+   "lastOk": "2026-12-24",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-23",
+   "lastOk": "2026-12-24",
    "primed": true
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-23",
+   "lastOk": "2026-12-24",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 21,
    "new": 0,
-   "lastOk": "2026-12-23",
+   "lastOk": "2026-12-24",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 17,
    "new": 0,
-   "lastOk": "2026-12-23",
+   "lastOk": "2026-12-24",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-23",
+   "lastOk": "2026-12-24",
    "primed": true
   },
   {
@@ -80,9 +80,8 @@
    "full": "Ministerstwo Rodziny, Pracy i Polityki Społecznej",
    "home": "https://www.gov.pl/web/rodzina",
    "cat": "wiadomosci",
-   "ok": true,
-   "found": 2,
-   "new": 0,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
    "lastOk": "2026-12-23",
    "primed": true
   },
@@ -95,7 +94,7 @@
    "ok": true,
    "found": 1,
    "new": 0,
-   "lastOk": "2026-12-23",
+   "lastOk": "2026-12-24",
    "primed": true
   },
   {
@@ -107,7 +106,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-23",
+   "lastOk": "2026-12-24",
    "primed": true
   },
   {
@@ -116,9 +115,8 @@
    "full": "Komenda Główna Państwowej Straży Pożarnej",
    "home": "https://www.gov.pl/web/kgpsp",
    "cat": "ppoz",
-   "ok": true,
-   "found": 3,
-   "new": 1,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
    "lastOk": "2026-12-23",
    "primed": true
   }
