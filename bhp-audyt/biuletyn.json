@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T11:23:37Z",
+ "generatedAt": "2026-12-28T13:33:14Z",
  "sources": [
   {
    "id": "du",
@@ -9,9 +9,9 @@
    "home": "https://dziennikustaw.gov.pl/",
    "cat": "przepisy",
    "ok": true,
-   "found": 5,
-   "new": 0,
-   "lastOk": "2026-12-27",
+   "found": 6,
+   "new": 1,
+   "lastOk": "2026-12-28",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-27",
+   "lastOk": "2026-12-28",
    "primed": true
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-27",
+   "lastOk": "2026-12-28",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 21,
    "new": 0,
-   "lastOk": "2026-12-27",
+   "lastOk": "2026-12-28",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 17,
    "new": 0,
-   "lastOk": "2026-12-27",
+   "lastOk": "2026-12-28",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 1,
-   "lastOk": "2026-12-27",
+   "lastOk": "2026-12-28",
    "primed": true
   },
   {
@@ -80,9 +80,10 @@
    "full": "Ministerstwo Rodziny, Pracy i Polityki Społecznej",
    "home": "https://www.gov.pl/web/rodzina",
    "cat": "wiadomosci",
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "lastOk": "2026-12-23",
+   "ok": true,
+   "found": 2,
+   "new": 0,
+   "lastOk": "2026-12-28",
    "primed": true
   },
   {
@@ -94,7 +95,7 @@
    "ok": true,
    "found": 1,
    "new": 0,
-   "lastOk": "2026-12-27",
+   "lastOk": "2026-12-28",
    "primed": true
   },
   {
@@ -106,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-27",
+   "lastOk": "2026-12-28",
    "primed": true
   },
   {
@@ -115,13 +116,28 @@
    "full": "Komenda Główna Państwowej Straży Pożarnej",
    "home": "https://www.gov.pl/web/kgpsp",
    "cat": "ppoz",
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "lastOk": "2026-12-23",
+   "ok": true,
+   "found": 3,
+   "new": 0,
+   "lastOk": "2026-12-28",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "d11be1e5bd8d",
+   "src": "du",
+   "cat": "przepisy",
+   "title": "Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 20 grudnia 2026 r. zmieniające rozporządzenie w sprawie różnicowania stopy procentowej składki na ubezpieczenie społeczne z tytułu wypadków przy pracy i chorób zawodowych w zależności od zagrożeń zawodowych i ich skutków",
+   "lead": "",
+   "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001773",
+   "date": "2026-12-23",
+   "seen": "2026-12-28",
+   "addr": "Dz.U. 2026 poz. 1773",
+   "type": "Rozporządzenie",
+   "kind": "zm",
+   "inForce": "2026-12-31"
+  },
   {
    "id": "8c506ae51939",
    "src": "psp",
@@ -2217,6 +2233,7 @@
   "483ddc91c43b",
   "485aa98c37dc",
   "4a5897394ae6",
+  "4aafdd33a940",
   "4bd417eaefb1",
   "4d26f7cbd0b0",
   "4f173bdb6fd7",
@@ -2227,6 +2244,7 @@
   "58e5a9a4265f",
   "5a19221edfd2",
   "5d1b6d20d792",
+  "5f4de080a43d",
   "5f975481e2d6",
   "6069ca90bed6",
   "61dd2c2abc39",
@@ -2240,6 +2258,7 @@
   "6b8ca661fc91",
   "6dc98afa0398",
   "6eeac15a0cc8",
+  "6f5dac4595e5",
   "7205eb42b84a",
   "721417269f3b",
   "7242aad4938a",
