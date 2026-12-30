@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T12:55:55Z",
+ "generatedAt": "2026-12-30T12:04:23Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 6,
    "new": 0,
-   "lastOk": "2026-12-29",
+   "lastOk": "2026-12-30",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-29",
+   "lastOk": "2026-12-30",
    "primed": true
   },
   {
@@ -32,9 +32,10 @@
    "full": "Państwowa Inspekcja Pracy",
    "home": "https://www.pip.gov.pl/",
    "cat": "pip",
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "lastOk": "2026-12-28",
+   "ok": true,
+   "found": 0,
+   "new": 0,
+   "lastOk": "2026-12-30",
    "primed": true
   },
   {
@@ -46,7 +47,7 @@
    "ok": true,
    "found": 21,
    "new": 0,
-   "lastOk": "2026-12-29",
+   "lastOk": "2026-12-30",
    "primed": true
   },
   {
@@ -58,7 +59,7 @@
    "ok": true,
    "found": 17,
    "new": 0,
-   "lastOk": "2026-12-29",
+   "lastOk": "2026-12-30",
    "primed": true
   },
   {
@@ -69,8 +70,8 @@
    "cat": "wiadomosci",
    "ok": true,
    "found": 18,
-   "new": 1,
-   "lastOk": "2026-12-29",
+   "new": 0,
+   "lastOk": "2026-12-30",
    "primed": true
   },
   {
@@ -82,7 +83,7 @@
    "ok": true,
    "found": 2,
    "new": 0,
-   "lastOk": "2026-12-29",
+   "lastOk": "2026-12-30",
    "primed": true
   },
   {
@@ -94,7 +95,7 @@
    "ok": true,
    "found": 1,
    "new": 0,
-   "lastOk": "2026-12-29",
+   "lastOk": "2026-12-30",
    "primed": true
   },
   {
@@ -106,7 +107,7 @@
    "ok": true,
    "found": 10,
    "new": 0,
-   "lastOk": "2026-12-29",
+   "lastOk": "2026-12-30",
    "primed": true
   },
   {
@@ -117,8 +118,8 @@
    "cat": "ppoz",
    "ok": true,
    "found": 4,
-   "new": 1,
-   "lastOk": "2026-12-29",
+   "new": 0,
+   "lastOk": "2026-12-30",
    "primed": true
   }
  ],
@@ -2223,6 +2224,7 @@
   "215f1f6f8212",
   "232aa6f5fa97",
   "25f3258d74f6",
+  "2666a5afa846",
   "2683bcef21e3",
   "26fdb53e6c63",
   "2922e51af87f",
@@ -2257,6 +2259,7 @@
   "4d26f7cbd0b0",
   "4f173bdb6fd7",
   "5012898e90d0",
+  "54bc9a933543",
   "56a5e5c16a08",
   "57ee87291177",
   "5886aa860e56",
