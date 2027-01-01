@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T12:35:59Z",
+ "generatedAt": "2027-01-01T13:05:29Z",
  "sources": [
   {
    "id": "du",
@@ -11,7 +11,7 @@
    "ok": true,
    "found": 6,
    "new": 0,
-   "lastOk": "2026-12-31",
+   "lastOk": "2027-01-01",
    "primed": true
   },
   {
@@ -23,7 +23,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-31",
+   "lastOk": "2027-01-01",
    "primed": true
   },
   {
@@ -35,7 +35,7 @@
    "ok": true,
    "found": 0,
    "new": 0,
-   "lastOk": "2026-12-31",
+   "lastOk": "2027-01-01",
    "primed": true
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "found": 21,
    "new": 0,
-   "lastOk": "2026-12-31",
+   "lastOk": "2027-01-01",
    "primed": true
   },
   {
@@ -59,7 +59,7 @@
    "ok": true,
    "found": 17,
    "new": 0,
-   "lastOk": "2026-12-31",
+   "lastOk": "2027-01-01",
    "primed": true
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "found": 18,
    "new": 0,
-   "lastOk": "2026-12-31",
+   "lastOk": "2027-01-01",
    "primed": true
   },
   {
@@ -80,9 +80,8 @@
    "full": "Ministerstwo Rodziny, Pracy i Polityki Społecznej",
    "home": "https://www.gov.pl/web/rodzina",
    "cat": "wiadomosci",
-   "ok": true,
-   "found": 2,
-   "new": 0,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
    "lastOk": "2026-12-31",
    "primed": true
   },
@@ -95,7 +94,7 @@
    "ok": true,
    "found": 1,
    "new": 0,
-   "lastOk": "2026-12-31",
+   "lastOk": "2027-01-01",
    "primed": true
   },
   {
@@ -106,8 +105,8 @@
    "cat": "ue",
    "ok": true,
    "found": 10,
-   "new": 0,
-   "lastOk": "2026-12-31",
+   "new": 1,
+   "lastOk": "2027-01-01",
    "primed": true
   },
   {
@@ -116,14 +115,23 @@
    "full": "Komenda Główna Państwowej Straży Pożarnej",
    "home": "https://www.gov.pl/web/kgpsp",
    "cat": "ppoz",
-   "ok": true,
-   "found": 4,
-   "new": 0,
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
    "lastOk": "2026-12-31",
    "primed": true
   }
  ],
  "items": [
+  {
+   "id": "b7d3c83f2a4e",
+   "src": "osha",
+   "cat": "ue",
+   "title": "Mental health and labour inspection in focus during Lithuania’s EU Presidency",
+   "lead": "Lithuania takes over the Presidency of the Council of the EU from January to June 2027, and has centered its agenda on security, resilience, competitiveness, inclusive society and EU enlargement. The Presidency also endeavours to ensure the creation of high-quality jobs, appropriate working conditions and a safe and…",
+   "url": "https://osha.europa.eu/en/oshnews/mental-health-and-labour-inspection-focus-during-lithuanias-eu-presidency",
+   "date": "2027-01-01",
+   "seen": "2027-01-01"
+  },
   {
    "id": "886abf99d32f",
    "src": "udt",
@@ -2371,6 +2379,7 @@
   "df4ffa1093ad",
   "df513bc36a15",
   "e56d787fad5a",
+  "e595a898b302",
   "e6442be0e0ff",
   "e775ca7fab23",
   "e9ef3c41d299",
